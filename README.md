@@ -1,8 +1,8 @@
-# STRIX
+# RAFNYR
 
 **Current Version:** v0.0.1
 
-STRIX is an experimental operating system written in C and x86_64 assembly.
+RAFNYR is an experimental operating system written in C and x86_64 assembly.
 
 The goal of the project is to explore low-level system development by implementing a custom boot process, kernel architecture, drivers, and system libraries from scratch.
 
@@ -199,7 +199,7 @@ docs/
 
 # Purpose
 
-STRIX is primarily a learning project intended to explore:
+RAFNYR is primarily a learning project intended to explore:
 
 - Operating systems Architecture
 - Operating systems Engineering
