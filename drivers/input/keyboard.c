@@ -55,6 +55,7 @@ typedef enum keycode {
     KEY_SINGLE_QUOTE,
     KEY_COMMA,
     KEY_DOT,
+    KEY_FORWARDSLASH,
     KEY_COUNT
 } keycode_t;
 
@@ -104,7 +105,8 @@ static const keycode_t scancode_to_keycode[128] = {[0x1E] = KEY_A,
                                                    [0x27] = KEY_SEMICOLON,
                                                    [0x28] = KEY_SINGLE_QUOTE,
                                                    [0x33] = KEY_COMMA,
-                                                   [0x34] = KEY_DOT};
+                                                   [0x34] = KEY_DOT,
+                                                   [0x35] = KEY_FORWARDSLASH};
 
 static const char keycode_to_ascii[KEY_COUNT] = {[KEY_NONE] = '\0',
                                                  [KEY_A] = 'a',
@@ -153,7 +155,8 @@ static const char keycode_to_ascii[KEY_COUNT] = {[KEY_NONE] = '\0',
                                                  [KEY_SEMICOLON] = ';',
                                                  [KEY_SINGLE_QUOTE] = '\'',
                                                  [KEY_COMMA] = ',',
-                                                 [KEY_DOT] = '.'};
+                                                 [KEY_DOT] = '.',
+                                                 [KEY_FORWARDSLASH] = '/'};
 
 static keycode_t translate_scancode_set1(uint8_t scancode)
 {
