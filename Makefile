@@ -69,7 +69,7 @@ all: $(IMG)
 # Formatter rule
 # -------------------------------
 format:
-	@echo "Formatting the Strix source code..."
+	@echo "Formatting the Rafnyr source code..."
 	@clang-format -i $(FORMAT_FILES)
 
 # -------------------------------
