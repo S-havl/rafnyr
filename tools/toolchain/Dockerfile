@@ -26,4 +26,4 @@ RUN wget https://ftp.gnu.org/gnu/gcc/gcc-13.2.0/gcc-13.2.0.tar.gz && \
     make install-gcc && make install-target-libgcc && \
     cd / && rm -rf /tmp/src
 
-WORKDIR /strix
+WORKDIR /rafnyr
